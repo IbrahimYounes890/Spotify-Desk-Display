@@ -35,7 +35,7 @@ I am going to go for a Spotify Desk Display, that will show me the album art, so
 
 # Working on the schematic
 
-I am going to be using my already bought ESP32 Devkit to save money for other things. I connected the pins using the guide, and also added a touch sensor for input.
+I am going to be using my already bought ESP32 Devkit to save money for other things. I connected the pins using the guide, and also added a touch sensor for input. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/CSRBTfO1gnf3OnVHBGadYvTR5GkJjHAY/00c32b6ba9587849c935ee97720fc783e97908dc9d884fea2576cda951680f59.png)
 
@@ -46,11 +46,11 @@ I am going to be using my already bought ESP32 Devkit to save money for other th
 **2.78h**
 
 # Starting Work on API and TFT Screen Firmware
-I started the day by looking at the coding section of the guide, and picked what libraries I was going to use.
+I started the day by looking at the coding section of the guide, and picked what libraries I was going to use. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/CSRBTfO1gnf3OnVHBGadYvTR5GkJjHAY/a54d27c964354132790c7f9960fe9e80d2d3d093ff3c33df062ba2651a4a4419.png)
 
-I decided to choose the TFT_eSPI library since it was a good match with my ESP32. I looked at the library docs.
+I decided to choose the TFT_eSPI library since it was a good match with my ESP32. I looked at the library docs. 
 
 DOCS - > https://doc-tft-espi.readthedocs.io/starting/
 
@@ -92,7 +92,7 @@ I really liked the design of these commercial versions that I was trying to DIY:
 
 ![image](https://halflife.hackclub-assets.com/sessions/CSRBTfO1gnf3OnVHBGadYvTR5GkJjHAY/253baf6fdc07cf908c8326215d168498851c02bcc2e1430f08ec7d10b39804b7.png)
 
-So this is what my inspo will be from.
+So this is what my inspo will be from. 
 
 # Starting the CAD
 I am again using Onshape since it is the software that I am most comfortable with. After around an hour, this is what I ended up with.
