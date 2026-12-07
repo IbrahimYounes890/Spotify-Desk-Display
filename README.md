@@ -7,6 +7,11 @@
 # Description
 This desk display shows music analytics and album art, with touch input for more info. It is designed around Spotify and uses the Last FM API connected to a Spotify Account to get the information. This was for Display Week for HalfLife HackClub
 
+# Schematic
+
+<img width="1491" height="817" alt="image" src="https://github.com/user-attachments/assets/95ab3e4f-3f3c-4e20-81d0-18b9791f6c22" />
+
+
 # Parts Used:
 * ESP-32 DEVKITC
 * TTP223 touch sensor
