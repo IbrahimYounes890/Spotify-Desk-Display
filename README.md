@@ -9,7 +9,8 @@ This desk display shows music analytics and album art, with touch input for more
 
 # Schematic
 
-<img width="1491" height="817" alt="image" src="https://github.com/user-attachments/assets/95ab3e4f-3f3c-4e20-81d0-18b9791f6c22" />
+<img width="1245" height="782" alt="image" src="https://github.com/user-attachments/assets/5c7ad392-a8b1-45f3-a69e-863f37374ad2" />
+
 
 
 # Parts Used:
